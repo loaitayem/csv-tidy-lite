@@ -58,7 +58,7 @@ python3 -I -m unittest discover -s tests -v
 
 ## Lite vs. Full CSV Tidy Kit
 
-This free repository covers header normalization, whitespace cleanup, and key-column deduplication. If you also need multi-style calendar date conversion (`--dayfirst` / `--monthfirst` with ambiguity protection), currency/amount normalization (`--decimal-comma` / `--comma-thousands`), non-UTF-8 encoding flags (`cp1252`, `utf-16-le`, `shift_jis`), delimiter conversion, empty-column removal, malformed-row isolation (`rejects.csv`), and a full Markdown audit report, those are packaged in the offline **CSV Tidy Kit**:
+This MIT-licensed repository covers header normalization, whitespace cleanup, and key-column deduplication. If you also need multi-style calendar date conversion (`--dayfirst` / `--monthfirst` with ambiguity protection), currency/amount normalization (`--decimal-comma` / `--comma-thousands`), non-UTF-8 encoding flags (`cp1252`, `utf-16-le`, `shift_jis`), delimiter conversion, empty-column removal, malformed-row isolation (`rejects.csv`), and a full Markdown audit report, those are packaged in the offline **CSV Tidy Kit**:
 
 - Payhip: https://payhip.com/b/x6Qqh
 - Gumroad: https://loaitayem.gumroad.com/l/fysgbn
@@ -72,4 +72,4 @@ This free repository covers header normalization, whitespace cleanup, and key-co
 
 ## License
 
-Free to use, not to resell — see [LICENSE](LICENSE).
+MIT License — see [LICENSE](LICENSE).

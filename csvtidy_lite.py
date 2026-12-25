@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """csvtidy_lite.py — Offline, zero-dependency CSV header cleaner and key deduplicator.
 
-(c) 2026 FABROQ LLC, free to use, not to resell. Runs locally using only the Python 3 standard library.
+MIT License. Runs locally using only the Python 3 standard library.
 """
 
 from __future__ import annotations
