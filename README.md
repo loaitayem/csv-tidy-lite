@@ -73,3 +73,5 @@ This free repository covers header normalization, whitespace cleanup, and key-co
 ## License
 
 Free to use, not to resell — see [LICENSE](LICENSE).
+
+© 2026 FABROQ LLC. Terms of use: see [LICENSE](LICENSE).
