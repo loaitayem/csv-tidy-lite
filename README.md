@@ -56,14 +56,6 @@ Notice that the duplicate `Plan` header became `plan` and `plan_2`, double space
 python3 -I -m unittest discover -s tests -v
 ```
 
-## Lite vs. Full CSV Tidy Kit
-
-This free repository covers header normalization, whitespace cleanup, and key-column deduplication. If you also need multi-style calendar date conversion (`--dayfirst` / `--monthfirst` with ambiguity protection), currency/amount normalization (`--decimal-comma` / `--comma-thousands`), non-UTF-8 encoding flags (`cp1252`, `utf-16-le`, `shift_jis`), delimiter conversion, empty-column removal, malformed-row isolation (`rejects.csv`), and a full Markdown audit report, those are packaged in the offline **CSV Tidy Kit**:
-
-- Payhip: https://payhip.com/b/x6Qqh
-- Gumroad: https://loaitayem.gumroad.com/l/fysgbn
-- **Fixed-Price Done-for-You One-File CSV Cleanup ($25 flat, up to 50,000 rows / 2 MB):** Don't want to run scripts yourself? Send one static, redacted/non-personal CSV (no credentials, card/tax IDs, or scraped lead lists) and get back the cleaned UTF-8 CSV + isolated rejects CSV + line-by-line duplicate audit report privately by email within 2 business days (AI-assisted deterministic Python workflow, 14-day fix-or-refund guarantee): https://payhip.com/b/HNqL6
-
 ## Limits
 
 - Command-line tool for UTF-8 CSV files read into memory; tested on macOS with Python 3.12 only (Windows and Linux not tested here).
